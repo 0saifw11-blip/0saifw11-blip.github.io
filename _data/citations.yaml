@@ -165,3 +165,39 @@
   link: https://doi.org/g86gqx
   plugin: sources.py
   file: sources.yaml
+- id: doi:10.1101/2024.11.25.625231
+  title: Ultra-high-throughput screening of antimicrobial combination therapies using
+    a two-stage transparent machine learning model
+  authors:
+  - Margaret M. Reuter
+  - Katherine L. Lev
+  - Jon Albo
+  - Harkirat Singh Arora
+  - Nemo Liu
+  - Shenghao Tan
+  - Madeline R. Shay
+  - Debmalya Sarkar
+  - Aaron Robida
+  - David H. Sherman
+  - Rudy J. Richardson
+  - Nate J. Cira
+  - Sriram Chandrasekaran
+  publisher: openRxiv
+  date: '2024-11-25'
+  link: https://doi.org/hcw5vb
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1073/pnas.2120432119
+  title: Marangoni spreading and contracting three-component droplets on completely
+    wetting surfaces
+  authors:
+  - Dieter A. Baumgartner
+  - Samira Shiri
+  - Shayandev Sinha
+  - Stefan Karpitschka
+  - Nate J. Cira
+  publisher: Proceedings of the National Academy of Sciences
+  date: '2022-05-04'
+  link: https://doi.org/hcw5vc
+  plugin: sources.py
+  file: sources.yaml
