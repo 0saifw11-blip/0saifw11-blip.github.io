@@ -15,7 +15,7 @@
   orcid: 0000-0002-7818-2962
   plugin: sources.py
   file: sources.yaml
-  image: https://ars.els-cdn.com/content/image/1-s2.0-S2001037020302804-gr1.jpg
+  image: images/physarum.jpg
 - id: doi:10.64898/2026.06.04.730180
   title: A digital droplet microarray for measuring tolerance to antibiotics
   authors:
