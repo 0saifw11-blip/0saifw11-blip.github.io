@@ -22,11 +22,13 @@
   image: images/colony.png
 
 - id: doi:10.1039/d4lc00656a
+  image: images/spray.png
 
 - id: doi:10.1038/s41467-024-54342-7
   image: images/networks.jpg
 
 - id: doi:10.1101/2024.11.25.625231
+  image: images/drugs.jpg
 
 - id: doi:10.1073/pnas.2120432119
 
