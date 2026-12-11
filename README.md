@@ -5,6 +5,6 @@
 
   # CiraLab's Website
 
-  Visit **[website URL](#)** 🚀
+  Visit **[ciralab.github.io/Cira-Lab-Website](https://ciralab.github.io/Cira-Lab-Website)** 🚀
 
   _Built with [Lab Website Template](https://greene-lab.gitbook.io/lab-website-template-docs)_
