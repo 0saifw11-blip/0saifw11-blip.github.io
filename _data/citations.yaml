@@ -30,6 +30,7 @@
   orcid: 0000-0002-7818-2962
   plugin: sources.py
   file: sources.yaml
+  image: images/kleb.jpg
 - id: doi:10.64898/2026.03.17.712446
   title: Precise loading of scarce reagents on droplet microarrays
   authors:
@@ -42,6 +43,7 @@
   orcid: 0000-0002-7818-2962
   plugin: sources.py
   file: sources.yaml
+  image: images/svl.jpg
 - id: doi:10.1039/D5LC00260E
   title: 'EZ-SPOTs: a simple, low-cost, high-throughput liquid handling platform applied
     to antimicrobial susceptibility testing of clinical isolates'
@@ -127,7 +129,6 @@
   publisher: Lab on a Chip
   date: '2026-01-01'
   link: https://doi.org/hcw5t7
-  image: https://iiif.elifesciences.org/lax:32822%2Felife-32822-fig8-v3.tif/full/863,/0/default.webp
   plugin: sources.py
   file: sources.yaml
 - id: doi:10.1099/mgen.0.001378
