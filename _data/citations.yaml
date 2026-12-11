@@ -129,6 +129,7 @@
   publisher: Lab on a Chip
   date: '2026-01-01'
   link: https://doi.org/hcw5t7
+  image: images/ez.png
   plugin: sources.py
   file: sources.yaml
 - id: doi:10.1099/mgen.0.001378
