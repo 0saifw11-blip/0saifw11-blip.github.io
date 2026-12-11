@@ -1,7 +1,7 @@
 # site properties and page defaults
 title: CiraLab
 subtitle: 
-description: The Cira Lab is using microscale fluid physics to enable high-throughput biology experiments.
+description: The Cira Lab is using microscale fluid physics to enable high-throughput biology experiments. We are an inquisitive lab who thinks broadly about science and engineering. We are interested in high-throughput combinatorial experiments to answer a range of biological questions, as enabled by high-throughput fluidics devices.  
 header: images/background.jpg
 footer: images/background.jpg
 proofer: false
@@ -9,7 +9,7 @@ proofer: false
 # site social media and other links
 links:
   email: njc222@cornell.edu
-  google-scholar: https://scholar.google.com/citations?user=OcEG_8sAAAAJ&hl=en&oi=ao
+  google-scholar: h
   github: CiraLab
 
 ### jekyll settings
