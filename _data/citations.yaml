@@ -107,7 +107,7 @@
   link: https://doi.org/hcw5t3
   type: paper
   description: Our paper introducing SPOTs!
-  image: https://journals.plos.org/ploscompbiol/article/figure/image?size=inline&id=info:doi/10.1371/journal.pcbi.1007128.g001&rev=2
+  image: images/spots.jpg
   tags:
   - SPOTs
   repo: greenelab/meta-review
