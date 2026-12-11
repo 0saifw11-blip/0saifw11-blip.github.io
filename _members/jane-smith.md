@@ -1,20 +1,13 @@
 ---
-name: Jane Smith
+name: Nate Cira
 image: images/photo.jpg
 role: principal-investigator
-affiliation: University of Colorado
 aliases:
-  - J. Smith
-  - J Smith
+  - N. Cira
+  - N Cira
+  - NJ Cira
 links:
   home-page: https://janesmith.com
   orcid: 0000-0001-8713-9213
 ---
-
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
-Faucibus purus in massa tempor nec feugiat nisl pretium fusce.
-Elit at imperdiet dui accumsan.
-Duis tristique sollicitudin nibh sit amet commodo nulla facilisi.
-Vitae elementum curabitur vitae nunc sed velit dignissim sodales.
-Lacinia at quis risus sed vulputate odio ut.
-Magna eget est lorem ipsum.
+Nate completed undergraduate majors in biomedical engineering, biology, biochemistry, microbiology, and molecular biology at the University of Wisconsin-Madison in 2011. He received his masters in 2013 and his PhD in 2017 from Stanford University where he was a member of the Quake lab. He has worked on projects involving microbiology, microfluidic devices, community ecology, capillarity and wetting, and network theory. He was an Evans Scholar, NSF GRFP Recipient, and a Siebel Scholar. He started the Cira lab as a Rowland Fellow at the Rowland Institute in late 2017 and as an assistant professor in Cornell University's Meinig School of Biomedical Engineering in 2021. ​
