@@ -6,8 +6,18 @@
     - SPOTs
   repo: greenelab/meta-review
 
-- id: doi:10.1016/j.csbj.2020.05.017
+- id: doi:10.64898/2026.08.13.744445
   image: https://ars.els-cdn.com/content/image/1-s2.0-S2001037020302804-gr1.jpg
 
-- id: doi:10.7554/eLife.32822
+- id: doi:10.1039/d5lc00260e
   image: https://iiif.elifesciences.org/lax:32822%2Felife-32822-fig8-v3.tif/full/863,/0/default.webp
+
+- id: doi:10.64898/2026.06.04.730180
+
+- id: doi:10.64898/2026.03.17.712446
+
+- id: doi:10.1099/mgen.0.001378
+
+- id: doi:10.1039/d4lc00656a
+
+- id: doi:10.1038/s41467-024-54342-7
