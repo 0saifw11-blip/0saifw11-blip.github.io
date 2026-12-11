@@ -152,6 +152,7 @@
   publisher: Lab on a Chip
   date: '2025-01-01'
   link: https://doi.org/g97bkv
+  image: images/spray.png
   plugin: sources.py
   file: sources.yaml
 - id: doi:10.1038/s41467-024-54342-7
@@ -189,6 +190,7 @@
   publisher: openRxiv
   date: '2024-11-25'
   link: https://doi.org/hcw5vb
+  image: images/drugs.jpg
   plugin: sources.py
   file: sources.yaml
 - id: doi:10.1073/pnas.2120432119
