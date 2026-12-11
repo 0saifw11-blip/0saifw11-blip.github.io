@@ -82,8 +82,8 @@
   date: '2021-07-08'
   link: https://doi.org/hcw5t8
   orcid: 0000-0002-7818-2962
-  plugin: orcid.py
-  file: orcid.yaml
+  plugin: sources.py
+  file: sources.yaml
 - id: doi:10.1101/2024.01.17.575712
   title: 'Surface Patterned Omniphobic Tiles (SPOTs): a versatile platform for scalable
     liquid handling'
@@ -199,5 +199,193 @@
   publisher: Proceedings of the National Academy of Sciences
   date: '2022-05-04'
   link: https://doi.org/hcw5vc
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1073/pnas.1808118115
+  title: Neutral and selective dynamics in a synthetic microbial community
+  authors:
+  - Nate J. Cira
+  - Michael T. Pearce
+  - Stephen R. Quake
+  publisher: Proceedings of the National Academy of Sciences
+  date: '2018-09-28'
+  link: https://doi.org/gfhn52
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1039/c7sm02361h
+  title: 'Two-component marangoni-contracted droplets: friction and shape'
+  authors:
+  - Adrien Benusiglio
+  - Nate J. Cira
+  - Manu Prakash
+  publisher: Soft Matter
+  date: '2018-01-01'
+  link: https://doi.org/gpzrqj
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.48550/arXiv.1711.06404
+  title: 'Two-component self-contracted droplets: long-range attraction and confinement
+    effects'
+  authors:
+  - Adrien Benusiglio
+  - Nate Cira
+  - Anna Wei Lai
+  - Manu Prakash
+  publisher: arXiv
+  date: '2017-01-01'
+  link: https://doi.org/hcw5vf
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.48550/arXiv.1711.07102
+  title: Elastomeric focusing enables application of hydraulic principles to solid
+    materials in order to create micromechanical actuators with giant displacements
+  authors:
+  - Nate J Cira
+  - Jason W Khoo
+  - Mika Jain
+  - Jack T Andraka
+  - Morgan L Paull
+  - Amber L Thomas
+  - Kevin Aliado
+  - Chad Viergever
+  - Feiqiao Yu
+  - Jonathan B Li
+  - Canh T Nguyen
+  - Michael Robles
+  - Ismail E Araci
+  - Stephen R Quake
+  publisher: arXiv
+  date: '2017-01-01'
+  link: https://doi.org/hcw5vg
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1039/c7lc00131b
+  title: Device and programming abstractions for spatiotemporal control of active
+    micro-particle swarms
+  authors:
+  - Amy T. Lam
+  - Karina G. Samuel-Gama
+  - Jonathan Griffin
+  - Matthew Loeun
+  - Lukas C. Gerber
+  - Zahid Hossain
+  - Nate J. Cira
+  - Seung Ah Lee
+  - Ingmar H. Riedel-Kruse
+  publisher: Lab on a Chip
+  date: '2017-01-01'
+  link: https://doi.org/hcw5vh
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1371/journal.pone.0162602
+  title: 'LudusScope: Accessible Interactive Smartphone Microscopy for Life-Science
+    Education'
+  authors:
+  - Honesty Kim
+  - Lukas Cyrill Gerber
+  - Daniel Chiu
+  - Seung Ah Lee
+  - Nate J. Cira
+  - Sherwin Yuyang Xia
+  - Ingmar H. Riedel-Kruse
+  publisher: PLOS ONE
+  date: '2016-10-05'
+  link: https://doi.org/f9gq8x
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1371/journal.pbio.1002110
+  title: A Biotic Game Design Project for Integrated Life Science and Engineering
+    Education
+  authors:
+  - Nate J. Cira
+  - Alice M. Chung
+  - Aleksandra K. Denisin
+  - Stefano Rensi
+  - Gabriel N. Sanchez
+  - Stephen R. Quake
+  - Ingmar H. Riedel-Kruse
+  publisher: PLOS Biology
+  date: '2015-03-25'
+  link: https://doi.org/f69r8z
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1145/2677199.2680561
+  title: Tangible Interactive Microbiology for Informal Science Education
+  authors:
+  - Seung Ah Lee
+  - Alice M. Chung
+  - Nate Cira
+  - Ingmar H. Riedel-Kruse
+  publisher: Proceedings of the Ninth International Conference on Tangible, Embedded,
+    and Embodied Interaction
+  date: '2015-01-15'
+  link: https://doi.org/hcw5vj
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1145/2702123.2702220
+  title: Trap it!
+  authors:
+  - Seung Ah Lee
+  - Engin Bumbacher
+  - Alice M. Chung
+  - Nate Cira
+  - Byron Walker
+  - Ji Young Park
+  - Barry Starr
+  - Paulo Blikstein
+  - Ingmar H. Riedel-Kruse
+  publisher: Proceedings of the 33rd Annual ACM Conference on Human Factors in Computing
+    Systems
+  date: '2015-04-18'
+  link: https://doi.org/gn8nd2
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1038/nature14272
+  title: Vapour-mediated sensing and motility in two-component droplets
+  authors:
+  - N. J. Cira
+  - A. Benusiglio
+  - M. Prakash
+  publisher: Nature
+  date: '2015-03-01'
+  link: https://doi.org/2zv
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1063/1.4894407
+  title: 'Dancing droplets: Autonomous surface tension-driven droplet motion'
+  authors:
+  - Nate J. Cira
+  - Adrien Benusiglio
+  - Manu Prakash
+  publisher: Physics of Fluids
+  date: '2014-09-01'
+  link: https://doi.org/hcw5vk
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1371/journal.pone.0041245
+  title: Rapid Identification of ESKAPE Bacterial Strains Using an Autonomous Microfluidic
+    Device
+  authors:
+  - Jack Y. Ho
+  - Nate J. Cira
+  - John A. Crooks
+  - Josue Baeza
+  - Douglas B. Weibel
+  publisher: PLoS ONE
+  date: '2012-07-27'
+  link: https://doi.org/f347qc
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1039/c2lc20887c
+  title: A self-loading microfluidic device for determining the minimum inhibitory
+    concentration of antibiotics
+  authors:
+  - Nate J. Cira
+  - Jack Y. Ho
+  - Megan E. Dueck
+  - Douglas B. Weibel
+  publisher: Lab Chip
+  date: '2012-01-01'
+  link: https://doi.org/fzx3j3
   plugin: sources.py
   file: sources.yaml
