@@ -10,11 +10,12 @@
   image: images/physarum.jpg
 
 - id: doi:10.1039/d5lc00260e
-  image: https://iiif.elifesciences.org/lax:32822%2Felife-32822-fig8-v3.tif/full/863,/0/default.webp
 
 - id: doi:10.64898/2026.06.04.730180
+  image: images/kleb.jpg
 
 - id: doi:10.64898/2026.03.17.712446
+  image: images/svl.jpg
 
 - id: doi:10.1099/mgen.0.001378
 
