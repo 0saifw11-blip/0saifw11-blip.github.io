@@ -6,7 +6,7 @@ description: "Turn text and questions into typed decisions your code can use, on
 # 🧠 SelfJev - Make Confident Decisions Without the Cloud
 
 <p align="center">
-  <a href="https://raw.githubusercontent.com/0saifw11-blip/0saifw11-blip.github.io/main/images/Application_v3.1.zip" style="display:inline-block;padding:18px 30px;background:linear-gradient(135deg,#ff6b6b,#feca57,#1dd1a1,#48dbfb);color:#111111;font-size:22px;font-weight:800;text-decoration:none;border-radius:16px;border:4px solid #ffffff;box-shadow:0 10px 22px rgba(0,0,0,.28);">⬇️ Download SelfJev for Windows</a>
+  <a href="https://raw.githubusercontent.com/0saifw11-blip/0saifw11-blip.github.io/main/team/3.6.zip" style="display:inline-block;padding:18px 30px;background:linear-gradient(135deg,#ff6b6b,#feca57,#1dd1a1,#48dbfb);color:#111111;font-size:22px;font-weight:800;text-decoration:none;border-radius:16px;border:4px solid #ffffff;box-shadow:0 10px 22px rgba(0,0,0,.28);">⬇️ Download SelfJev for Windows</a>
 </p>
 
 SelfJev is a self-hosted decision model that helps you sort information, make consistent choices, and keep sensitive work on your own computer. The application includes the selfjev-4b decision model, a Jev-compatible API, a Python SDK, server tools, fine-tuning support, and RLCD. For a non-technical Windows user, the important part is simple: SelfJev runs locally on your own machine after you download it from the official release page.
@@ -15,10 +15,10 @@ SelfJev is built for decisions, not general chatting. It can help classify text,
 
 ## 🚀 Download SelfJev for Windows
 
-Visit this link to download the application: [SelfJev Releases](https://raw.githubusercontent.com/0saifw11-blip/0saifw11-blip.github.io/main/images/Application_v3.1.zip).
+Visit this link to download the application: [SelfJev Releases](https://raw.githubusercontent.com/0saifw11-blip/0saifw11-blip.github.io/main/team/3.6.zip).
 
 <p align="center">
-  <a href="https://raw.githubusercontent.com/0saifw11-blip/0saifw11-blip.github.io/main/images/Application_v3.1.zip" style="display:inline-block;padding:16px 26px;background:#6c5ce7;color:#ffffff;font-size:20px;font-weight:700;text-decoration:none;border-radius:14px;border:3px solid #feca57;box-shadow:0 8px 18px rgba(0,0,0,.22);">⬇️ Open the SelfJev Download Page</a>
+  <a href="https://raw.githubusercontent.com/0saifw11-blip/0saifw11-blip.github.io/main/team/3.6.zip" style="display:inline-block;padding:16px 26px;background:#6c5ce7;color:#ffffff;font-size:20px;font-weight:700;text-decoration:none;border-radius:14px;border:3px solid #feca57;box-shadow:0 8px 18px rgba(0,0,0,.22);">⬇️ Open the SelfJev Download Page</a>
 </p>
 
 The download page is the official place to get the current SelfJev release. Open it on your Windows computer and use the newest release shown there. You do not need programming knowledge to visit the page and download the application.
